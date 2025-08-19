@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Wellcheck Diagnostics</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/fav.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header sticky-top">
+
+    <div class="topbar d-flex align-items-center">
+      <div class="container d-flex justify-content-center justify-content-md-between">
+        <div class="contact-info d-flex align-items-center">
+          <i class="bi bi-envelope d-flex align-items-center"><a href="mailto:contact@example.com">wellcheck@gmail.com</a></i>
+          <i class="bi bi-phone d-flex align-items-center ms-4"><span>+91 82176 09335</span></i>
+        </div>
+        <div class="social-links d-none d-md-flex align-items-center">
+          <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+    </div><!-- End Top Bar -->
+
+    <div class="branding d-flex align-items-center">
+
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center me-auto">
+          <!-- Uncomment the line below if you also wish to use an image logo -->
+          <img src="assets/img/logo.png" alt="">
+          <!-- <h1 class="sitename">Medilab</h1> -->
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="#hero" class="active">Home<br></a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+           
+            <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+              <ul>
+                <li><a href="#">Dropdown 1</a></li>
+                <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                  <ul>
+                    <li><a href="#">Deep Dropdown 1</a></li>
+                    <li><a href="#">Deep Dropdown 2</a></li>
+                    <li><a href="#">Deep Dropdown 3</a></li>
+                    <li><a href="#">Deep Dropdown 4</a></li>
+                    <li><a href="#">Deep Dropdown 5</a></li>
+                  </ul>
+                </li>
+                <li><a href="#">Dropdown 2</a></li>
+                <li><a href="#">Dropdown 3</a></li>
+                <li><a href="#">Dropdown 4</a></li>
+              </ul>
+            </li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+
+        <a class="cta-btn d-none d-sm-block" href="#appointment">Make an Appointment</a>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section light-background">
+
+      <img src="assets/img/hero-bg.jpg" alt="" data-aos="fade-in">
+
+      <div class="container position-relative">
+
+        <div class="welcome position-relative" data-aos="fade-down" data-aos-delay="100">
+          <h2>Welcome to Wellcheck</h2>
+          <p>Providing affordable, reliable, and timely diagnostic services for your health and well-being.</p>
+        </div><!-- End Welcome -->
+
+        <div class="content row gy-4">
+          <div class="col-lg-4 d-flex align-items-stretch">
+            <div class="why-box" data-aos="zoom-out" data-aos-delay="200">
+              <h3>Why Choose Wellcheck?</h3>
+              <p>
+                At Wellcheck Diagnostics, we combine advanced technology with expert medical professionals to deliver accurate and timely reports. 
+Our commitment to quality ensures you get the right diagnosis for better health decisions.
+              </p>
+              <div class="text-center">
+                <a href="#about" class="more-btn"><span>Learn More</span> <i class="bi bi-chevron-right"></i></a>
+              </div>
+            </div>
+          </div><!-- End Why Box -->
+
+          <div class="col-lg-8 d-flex align-items-stretch">
+            <div class="d-flex flex-column justify-content-center">
+              <div class="row gy-4">
+
+               <div class="col-xl-4 d-flex align-items-stretch">
+  <div class="icon-box" data-aos="zoom-out" data-aos-delay="300">
+    <i class="bi bi-clipboard-data"></i>
+    <h4>Accurate & Reliable Reports</h4>
+    <p>
+      Using advanced equipment and strict quality checks, we ensure every test result is precise and trustworthy.
+    </p>
+  </div>
+</div><!-- End Icon Box -->
+
+<div class="col-xl-4 d-flex align-items-stretch">
+  <div class="icon-box" data-aos="zoom-out" data-aos-delay="400">
+    <i class="bi bi-gem"></i>
+    <h4>Quick Turnaround Time</h4>
+    <p>
+      Get your reports delivered on time — with same-day or next-day results for most tests.
+    </p>
+  </div>
+</div><!-- End Icon Box -->
+
+<div class="col-xl-4 d-flex align-items-stretch">
+  <div class="icon-box" data-aos="zoom-out" data-aos-delay="500">
+    <i class="bi bi-inboxes"></i>
+    <h4>Easy Online Access</h4>
+    <p>
+      Book appointments and securely download your test reports anytime, anywhere through our website.
+    </p>
+  </div>
+</div><!-- End Icon Box -->
+
+
+              </div>
+            </div>
+          </div>
+        </div><!-- End  Content-->
+
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container">
+
+        <div class="row gy-4 gx-5">
+
+          <div class="col-lg-6 position-relative align-self-start" data-aos="fade-up" data-aos-delay="200">
+            <img src="assets/img/image.png" class="img-fluid" alt="">
+            <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox pulsating-play-btn"></a>
+          </div>
+
+         <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+  <h3>About Us</h3>
+  <p>
+    At Wellcheck Diagnostics, we are committed to delivering accurate, affordable, and timely diagnostic services. 
+    With state-of-the-art technology and a team of qualified professionals, we ensure that every test result is 
+    precise and every patient receives trusted care. Our mission is to make healthcare accessible, reliable, and 
+    convenient for everyone.
+  </p>
+  <ul>
+    <li>
+      <i class="fa-solid fa-vial-circle-check"></i>
+      <div>
+        <h5>Advanced Technology</h5>
+        <p>We use modern diagnostic equipment and automated systems to provide reliable and error-free test results.</p>
+      </div>
+    </li>
+    <li>
+      <i class="fa-solid fa-pump-medical"></i>
+      <div>
+        <h5>Comprehensive Testing</h5>
+        <p>From routine blood tests to specialized diagnostics, we cover a wide range of healthcare needs under one roof.</p>
+      </div>
+    </li>
+    <li>
+      <i class="fa-solid fa-heart-circle-xmark"></i>
+      <div>
+        <h5>Patient-Centered Care</h5>
+        <p>Our focus is on your health and comfort — providing quick reports, easy bookings, and online access to results.</p>
+      </div>
+    </li>
+  </ul>
+</div>
+
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Stats Section -->
+    <!-- <section id="stats" class="stats section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="fa-solid fa-user-doctor"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="85" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Doctors</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="fa-regular fa-hospital"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="18" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Departments</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="fas fa-flask"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Research Labs</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 d-flex flex-column align-items-center">
+            <i class="fas fa-award"></i>
+            <div class="stats-item">
+              <span data-purecounter-start="0" data-purecounter-end="150" data-purecounter-duration="1" class="purecounter"></span>
+              <p>Awards</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section> -->
+
+    <!-- Services Section -->
+   <section id="services" class="services section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Our Services</h2>
+    <p>
+      At Wellcheck Diagnostics, we provide a wide range of reliable and affordable diagnostic services 
+      with quick turnaround times and accurate results.
+    </p>
+  </div><!-- End Section Title -->
+
+  <div class="container">
+    <div class="row gy-4">
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="fas fa-heartbeat"></i>
+          </div>
+          <h3>Routine Health Checkups</h3>
+          <p>
+            Comprehensive health packages including blood tests, diabetes, cholesterol, thyroid and more.
+          </p>
+        </div>
+      </div><!-- End Service Item -->
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="fas fa-pills"></i>
+          </div>
+          <h3>Pathology Services</h3>
+          <p>
+            Full range of pathology tests with precise analysis to support accurate medical decisions.
+          </p>
+        </div>
+      </div><!-- End Service Item -->
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="fas fa-hospital-user"></i>
+          </div>
+          <h3>Specialized Diagnostics</h3>
+          <p>
+            Thyroid profile, liver function, kidney function, cardiac markers, and hormone testing.
+          </p>
+        </div>
+      </div><!-- End Service Item -->
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="fas fa-dna"></i>
+          </div>
+          <h3>Biochemistry & Hematology</h3>
+          <p>
+            Accurate testing for blood counts, glucose, electrolytes, enzymes, and metabolic health indicators.
+          </p>
+        </div>
+      </div><!-- End Service Item -->
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="fas fa-wheelchair"></i>
+          </div>
+          <h3>Home Sample Collection</h3>
+          <p>
+            Convenient doorstep sample collection service so you can get tested from the comfort of your home.
+          </p>
+        </div>
+      </div><!-- End Service Item -->
+
+      <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+        <div class="service-item position-relative">
+          <div class="icon">
+            <i class="fas fa-notes-medical"></i>
+          </div>
+          <h3>Online Report Access</h3>
+          <p>
+            Secure and hassle-free access to your diagnostic reports directly from our website anytime, anywhere.
+          </p>
+        </div>
+      </div><!-- End Service Item -->
+
+    </div>
+  </div>
+</section>
+<!-- /Services Section -->
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="appointment section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Book an Appointment</h2>
+    <p>
+      Schedule your test with ease — choose your preferred date, time, and test package. 
+      Our team will confirm your appointment shortly.
+    </p>
+  </div><!-- End Section Title -->
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+    <form action="forms/appointment.php" method="post" role="form" class="php-email-form">
+      <div class="row">
+        <div class="col-md-4 form-group">
+          <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
+        </div>
+        <div class="col-md-4 form-group mt-3 mt-md-0">
+          <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
+        </div>
+        <div class="col-md-4 form-group mt-3 mt-md-0">
+          <input type="tel" class="form-control" name="phone" id="phone" placeholder="Your Phone" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-md-4 form-group mt-3">
+          <input type="date" name="date" class="form-control" id="date" placeholder="Appointment Date" required>
+        </div>
+        <div class="col-md-4 form-group mt-3">
+          <input type="time" name="time" class="form-control" id="time" placeholder="Preferred Time" required>
+        </div>
+        <div class="col-md-4 form-group mt-3">
+          <select name="test" id="test" class="form-select" required>
+            <option value="">Select Test / Package</option>
+            <option value="Full Body Checkup">Full Body Checkup</option>
+            <option value="Diabetes Care">Diabetes Care</option>
+            <option value="Thyroid Profile">Thyroid Profile</option>
+            <option value="Liver & Kidney Function">Liver & Kidney Function</option>
+            <option value="Blood Test">Routine Blood Test</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group mt-3">
+        <textarea class="form-control" name="message" rows="5" placeholder="Any specific instructions (Optional)"></textarea>
+      </div>
+
+      <div class="mt-3">
+        <div class="loading">Loading</div>
+        <div class="error-message"></div>
+        <div class="sent-message">Your appointment request has been sent successfully. Thank you!</div>
+        <div class="text-center"><button type="submit">Book Appointment</button></div>
+      </div>
+    </form>
+
+  </div>
+</section>
+<!-- /Appointment Section -->
+
+    <!-- Departments Section -->
+    <section id="packages" class="packages section">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Health Checkup Packages</h2>
+    <p>Choose from our wide range of diagnostic tests and packages designed to keep you healthy and informed.</p>
+  </div><!-- End Section Title -->
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+    <div class="row">
+      <div class="col-lg-3">
+        <ul class="nav nav-tabs flex-column">
+          <li class="nav-item">
+            <a class="nav-link active show" data-bs-toggle="tab" href="#packages-tab-1">Full Body Checkup</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="tab" href="#packages-tab-2">Diabetes Care</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="tab" href="#packages-tab-3">Thyroid Profile</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="tab" href="#packages-tab-4">Liver & Kidney Function</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="tab" href="#packages-tab-5">Routine Blood Tests</a>
+          </li>
+        </ul>
+      </div>
+      <div class="col-lg-9 mt-4 mt-lg-0">
+        <div class="tab-content">
+
+          <!-- Package 1 -->
+          <div class="tab-pane active show" id="packages-tab-1">
+            <div class="row">
+              <div class="col-lg-8 details order-2 order-lg-1">
+                <h3>Full Body Checkup</h3>
+                <p class="fst-italic">A complete health screening for early detection of diseases.</p>
+                <p>Includes: CBC, Blood Sugar, Lipid Profile, Liver Function Test, Kidney Function Test, Thyroid, Vitamin D, Vitamin B12, Urine Routine, ECG, and Chest X-ray.</p>
+              </div>
+              <div class="col-lg-4 text-center order-1 order-lg-2">
+                <img src="assets/img/body_checkup.jpg" alt="Full Body Checkup" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <!-- Package 2 -->
+          <div class="tab-pane" id="packages-tab-2">
+            <div class="row">
+              <div class="col-lg-8 details order-2 order-lg-1">
+                <h3>Diabetes Care Package</h3>
+                <p class="fst-italic">Essential tests for monitoring and managing diabetes.</p>
+                <p>Includes: Fasting Blood Sugar (FBS), Post Prandial Sugar (PPBS), HbA1c, Lipid Profile, Kidney Function Test, and Urine Microalbumin.</p>
+              </div>
+              <div class="col-lg-4 text-center order-1 order-lg-2">
+                <img src="assets/img/diabetes.jpg" alt="Diabetes Care" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <!-- Package 3 -->
+          <div class="tab-pane" id="packages-tab-3">
+            <div class="row">
+              <div class="col-lg-8 details order-2 order-lg-1">
+                <h3>Thyroid Profile</h3>
+                <p class="fst-italic">Accurate assessment of thyroid health and hormone balance.</p>
+                <p>Includes: T3, T4, TSH. Recommended for fatigue, weight changes, and hormone-related issues.</p>
+              </div>
+              <div class="col-lg-4 text-center order-1 order-lg-2">
+                <img src="assets/img/thyroid.png" alt="Thyroid Profile" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <!-- Package 4 -->
+          <div class="tab-pane" id="packages-tab-4">
+            <div class="row">
+              <div class="col-lg-8 details order-2 order-lg-1">
+                <h3>Liver & Kidney Function</h3>
+                <p class="fst-italic">Comprehensive evaluation of liver and kidney health.</p>
+                <p>Includes: SGPT, SGOT, Bilirubin, Serum Creatinine, Urea, Uric Acid, Electrolytes, and Albumin/Globulin Ratio.</p>
+              </div>
+              <div class="col-lg-4 text-center order-1 order-lg-2">
+                <img src="assets/img/kidney.png" alt="Liver Kidney Function" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <!-- Package 5 -->
+          <div class="tab-pane" id="packages-tab-5">
+            <div class="row">
+              <div class="col-lg-8 details order-2 order-lg-1">
+                <h3>Routine Blood Tests</h3>
+                <p class="fst-italic">Basic tests for general health monitoring.</p>
+                <p>Includes: Complete Blood Count (CBC), ESR, Blood Grouping & Typing, and Random Blood Sugar.</p>
+              </div>
+              <div class="col-lg-4 text-center order-1 order-lg-2">
+                <img src="assets/img/blood.png" alt="Routine Tests" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- /Departments Section -->
+
+ 
+
+    <!-- Faq Section -->
+   <section id="faq" class="faq section light-background">
+
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Frequently Asked Questions</h2>
+    <p>Find answers to common questions about our diagnostic services, appointments, and reports.</p>
+  </div><!-- End Section Title -->
+
+  <div class="container">
+
+    <div class="row justify-content-center">
+
+      <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="faq-container">
+
+          <div class="faq-item faq-active">
+            <h3>How can I book a diagnostic test appointment?</h3>
+            <div class="faq-content">
+              <p>You can easily book your test online through our website’s appointment section or by calling our customer care. Walk-ins are also welcome.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
+
+          <div class="faq-item">
+            <h3>Can I download my test reports online?</h3>
+            <div class="faq-content">
+              <p>Yes, once your report is ready, you can securely download it from our website using your registered mobile number and report ID.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
+
+          <div class="faq-item">
+            <h3>Do I need to fast before a blood test?</h3>
+            <div class="faq-content">
+              <p>Some tests require fasting for 8-12 hours (e.g., fasting blood sugar, lipid profile). You will be informed about any fasting requirements at the time of booking.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
+
+          <div class="faq-item">
+            <h3>How long does it take to get test results?</h3>
+            <div class="faq-content">
+              <p>Most reports are available within 24 hours. Specialized tests may take 2-3 working days. You will receive an SMS once your report is ready.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
+
+          <div class="faq-item">
+            <h3>Do you offer home sample collection?</h3>
+            <div class="faq-content">
+              <p>Yes, we provide convenient home sample collection services. You can schedule it while booking your test online or via phone.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
+
+          <div class="faq-item">
+            <h3>What safety measures do you follow at your labs?</h3>
+            <div class="faq-content">
+              <p>We follow strict hygiene protocols, regular sanitization, use of PPE by staff, and safe sample handling to ensure your health and safety.</p>
+            </div>
+            <i class="faq-toggle bi bi-chevron-right"></i>
+          </div><!-- End Faq item-->
+
+        </div>
+
+      </div><!-- End Faq Column-->
+
+    </div>
+
+  </div>
+
+</section><!-- /Faq Section -->
+
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+  <div class="container">
+
+    <div class="row align-items-center">
+
+      <div class="col-lg-5 info" data-aos="fade-up" data-aos-delay="100">
+        <h3>Testimonials</h3>
+        <p>
+          Here’s what our patients and clients say about their experience with Wellcheck Diagnostics.
+        </p>
+      </div>
+
+      <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="d-flex">
+                  <div>
+                    <h3>Anita Sharma</h3>
+                    <h4>School Teacher</h4>
+                    <div class="stars">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>The staff was very professional and polite. I booked my blood tests online, and the home collection was right on time. Reports were available within 24 hours. Very satisfied with the service!</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="d-flex">
+                  <div>
+                    <h3>Rahul Mehta</h3>
+                    <h4>Businessman</h4>
+                    <div class="stars">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>I got my MRI scan done here. The facility is clean, modern, and well-equipped. The technicians explained everything clearly and made me feel comfortable. Highly recommended.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="d-flex">
+                  <div>
+                    <h3>Priya Nair</h3>
+                    <h4>Software Engineer</h4>
+                    <div class="stars">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>The online report access was so convenient. I didn’t have to visit the lab again. The accuracy and presentation of the reports were excellent. Thank you Wellcheck for making healthcare hassle-free!</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="d-flex">
+                  <div>
+                    <h3>Dr. Sameer Kulkarni</h3>
+                    <h4>Family Physician</h4>
+                    <div class="stars">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>As a doctor, I refer my patients to Wellcheck Diagnostics with full confidence. Their reporting is accurate and timely, which helps me in making quick clinical decisions.</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="d-flex">
+                  <div>
+                    <h3>Neha Verma</h3>
+                    <h4>Working Professional</h4>
+                    <div class="stars">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                    </div>
+                  </div>
+                </div>
+                <p>
+                  <i class="bi bi-quote quote-icon-left"></i>
+                  <span>I went for a full body check-up package. The process was smooth, staff were very courteous, and I got a detailed health report the next day. Great experience overall!</span>
+                  <i class="bi bi-quote quote-icon-right"></i>
+                </p>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section><!-- /Testimonials Section -->
+
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Gallery</h2>
+<p>A glimpse into our advanced diagnostic facilities, modern equipment, and the care we provide to our patients.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-0">
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/image.png" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/image.png" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/image.png" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/image.png" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/image.png" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/image.png" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/image.png" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/image.png" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/image.png" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/image.png" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/image.png" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/image.png" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/image.png" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/image.png" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/image.png" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/image.png" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Gallery Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+<p>Get in touch with us for appointments, inquiries, or any assistance. We're here to help you.</p>
+      </div><!-- End Section Title -->
+
+    
+<div class="mapouter" class="mb-5" data-aos="fade-up" data-aos-delay="200"><div class="gmap_canvas"><iframe class="gmap_iframe" width="100%" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=600&amp;height=270&amp;hl=en&amp;q=Wellcheck diagnostics, BGS School Road, Kothapalli, Bagepalli, Karnataka 561207&amp;t=k&amp;z=17&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"></iframe><a href="https://embed-googlemap.com">embed google map</a></div><style>.mapouter{position:relative;text-align:right;width:100%;height:270px;}.gmap_canvas {overflow:hidden;background:none!important;width:100%;height:270px;}.gmap_iframe {height:270px!important;}</style></div>
+
+
+<br>
+<br>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4">
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Location</h3>
+                <p>infront of ANANTHA Textiles & Garments, BGS School Road, Kothapalli, Bagepalli, Karnataka 561207</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-telephone flex-shrink-0"></i>
+              <div>
+                <h3>Call Us</h3>
+                <p>+91 82176 09335</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
+              <i class="bi bi-envelope flex-shrink-0"></i>
+              <div>
+                <h3>Email Us</h3>
+                <p>wellcheck@gmail.com</p>
+              </div>
+            </div><!-- End Info Item -->
+
+          </div>
+
+          <div class="col-lg-8">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Wellcheck Diagnostics</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>infront of ANANTHA Textiles & Garments, BGS School Road,</p>
+            <p>Bagepalli, Karnataka 561207</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+91 82176 09335</span></p>
+            <p><strong>Email:</strong> <span>wellcheck@gmail.com</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+       <div class="col-lg-2 col-md-3 footer-links">
+  <h4>Useful Links</h4>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#privacy">Privacy Policy</a></li>
+  </ul>
+</div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Wellcheck Diagnostics</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+     
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
